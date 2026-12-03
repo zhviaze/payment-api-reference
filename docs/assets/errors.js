@@ -1,8 +1,8 @@
 'use strict';
 const eEscape=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const ED=window.INTAPAY_ERRORS;let currentPage=0,filtered=[];const pageSize=100;
+const ED=window.GW_ERRORS;let currentPage=0,filtered=[];const pageSize=100;
 const brandList=[...new Set(ED.errors.map(e=>e.brand))].sort();$('error-brand').innerHTML+='<optgroup label="保存基準のブランド区分">'+brandList.map(b=>`<option value="${eEscape(b)}">${eEscape(b)}</option>`).join('')+'</optgroup>';
-const alias=name=>name.replace(/^IntaPay/,'').replace(/[\s()（）、]/g,'');
+const alias=name=>name.replace(/^GW/,'').replace(/[\s()（）、]/g,'');
 function matchApi(e,a){if(e.group!==a.group)return false;const n=alias(a.name);return e.applies.some(x=>alias(x)===n||(n==='参照レート取得'&&x==='参照レート'));}
 function filterErrors(reset=true){if(reset)currentPage=0;const q=normalize($('error-query').value.trim()),g=$('error-group').value,b=$('error-brand').value,a=ED.apis.find(a=>a.id===$('error-api').value);filtered=ED.errors.filter(e=>(g==='all'||e.group===g)&&(b==='all'||e.brand===b)&&(!a||matchApi(e,a))&&normalize([e.code,e.meaning,e.category_label,...e.applies].join(' ')).includes(q));renderErrors();}
 function renderErrors(){const start=currentPage*pageSize,items=filtered.slice(start,start+pageSize);$('error-count').textContent=filtered.length+' / '+ED.errors.length+' 定義';$('error-list').innerHTML=items.length?items.map(e=>`<article class="error-card"><div class="error-heading"><code>${eEscape(e.code)}</code><span class="tag">${eEscape(e.group)} / ${eEscape(e.brand)}</span></div><p>${eEscape(e.meaning)}</p><div class="error-scope"><strong>対象操作:</strong> ${eEscape(e.applies.join(' / ')||'操作別マークなし')}</div><div class="error-advice"><strong>確認の進め方（独自の推奨）</strong><p>${eEscape(e.action)}</p></div></article>`).join(''):'<div class="notice">一致する定義がありません。操作別の適用マークがない通知・SDKの場合もあります。方式だけに絞るか、コードで検索してください。</div>';$('error-page').textContent=filtered.length?`${start+1}–${Math.min(start+pageSize,filtered.length)} / ${filtered.length}`:'0 件';$('error-prev').disabled=currentPage===0;$('error-next').disabled=start+pageSize>=filtered.length;}
