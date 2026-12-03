@@ -1,0 +1,11 @@
+{
+  "total_purchase_amou": 1,
+  "total_purchase_count": 1,
+  "identification_status": "MAIL",
+  "shop_customer_id": "SAMPLE_SHOP_CUSTOMER_ID",
+  "membership_period": 1,
+  "terminal_id": "SAMPLE_TERMINAL_ID",
+  "past_merchandise_category": "SAMPLE_PAST_MERCHANDISE_CATEGORY",
+  "past_brand_name": "SAMPLE_PAST_BRAND_NAME",
+  "past_payment_method": "SAMPLE_PAST_PAYMENT_METHOD"
+}

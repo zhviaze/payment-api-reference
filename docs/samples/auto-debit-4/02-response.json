@@ -1,0 +1,22 @@
+{
+  "return_code": "SUCCESS",
+  "return_msg": "OK",
+  "result_code": "SUCCESS",
+  "err_code": "SAMPLE_ERR_CODE",
+  "err_code_des": "SAMPLE_ERR_CODE_DES",
+  "nonce_str": "sampleNonce000000000000000000001",
+  "sign_type": "HMAC-SHA256",
+  "sign": "0000000000000000000000000000000000000000000000000000000000000000",
+  "contract_id": "SAMPLE-CONTRACT-0001",
+  "mch_contract_id": "SAMPLE-CONTRACT-0001",
+  "mch_cancel_id": "SAMPLE-CANCEL-0001",
+  "state": "SUCCESS",
+  "signed_time": "20261204100000",
+  "expire_time": "20271204100000",
+  "terminated_time": "20261204110000",
+  "termination_mode": "SAMPLE_TERMINATION_MODE",
+  "capture_type": "BALANCE",
+  "sub_pay_type": "SAMPLE_SUB_PAY_TYPE",
+  "session_id": "SAMPLE_SESSION",
+  "sub_openid": "SAMPLE_SUB_OPENID"
+}

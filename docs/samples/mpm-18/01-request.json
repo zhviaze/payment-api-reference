@@ -1,0 +1,14 @@
+{
+  "machant_id": "SAMPLE_MERCHANT",
+  "mch_transaction_id": "SAMPLE-PAY-0001",
+  "device_id": "192.0.2.10",
+  "body": "サンプル商品",
+  "total_fee": 1000,
+  "detail": "{}",
+  "goods_tag": "SAMPLE_GOODS_TAG",
+  "notify_url": "https://merchant.example/notify",
+  "pay_type": "0",
+  "nonce_str": "sampleNonce000000000000000000001",
+  "sign_type": "HMAC-SHA256",
+  "sign": "0000000000000000000000000000000000000000000000000000000000000000"
+}

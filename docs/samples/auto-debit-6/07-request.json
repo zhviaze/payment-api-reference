@@ -1,0 +1,8 @@
+{
+  "user_id": "SAMPLE_USER_ID",
+  "membership_period": 1,
+  "identification_status": "MAIL",
+  "total_sales_count": 1,
+  "total_sales_amount": 1,
+  "past_merchandise_category": "SAMPLE_PAST_MERCHANDISE_CATEGORY"
+}

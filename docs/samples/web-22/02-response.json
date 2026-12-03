@@ -1,0 +1,15 @@
+{
+  "return_code": "SUCCESS",
+  "return_msg": "OK",
+  "result_code": "SUCCESS",
+  "err_code": "SAMPLE_ERR_CODE",
+  "err_code_des": "SAMPLE_ERR_CODE_DES",
+  "nonce_str": "sampleNonce000000000000000000001",
+  "sign_type": "HMAC-SHA256",
+  "sign": "0000000000000000000000000000000000000000000000000000000000000000",
+  "isc_transaction_id": "SAMPLE-ISC-PAY-0001",
+  "mch_transaction_id": "SAMPLE-PAY-0001",
+  "wx_transaction_id": "SAMPLE-REMOTE-PAY-0001",
+  "trade_state": "SUCCESS",
+  "total_fee": 1000
+}

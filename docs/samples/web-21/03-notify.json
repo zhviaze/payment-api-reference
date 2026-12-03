@@ -1,0 +1,6 @@
+{
+  "shipping_address": {},
+  "billing_address": "{}",
+  "buyer": {},
+  "payment_descriptor": "SAMPLE_PAYMENT_DESCRIPTOR"
+}

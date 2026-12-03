@@ -1,0 +1,12 @@
+{
+  "goods_id": "SAMPLE-GOODS-001",
+  "wxpay_goods_id": "SAMPLE_WXPAY_GOODS_ID",
+  "goods_name": "サンプル商品",
+  "brand_name": "SAMPLE_BRAND_NAME",
+  "quantity": 1,
+  "price": 1000,
+  "description": "SAMPLE_DESCRIPTION",
+  "tax": 0,
+  "category": "1010",
+  "image_url": "https://merchant.example/sample-product.png"
+}

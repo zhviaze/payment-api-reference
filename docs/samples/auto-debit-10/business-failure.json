@@ -1,0 +1,6 @@
+{
+  "return_code": "SUCCESS",
+  "result_code": "FAIL",
+  "err_code": "SAMPLE_ERROR",
+  "err_code_des": "説明用の架空エラー"
+}

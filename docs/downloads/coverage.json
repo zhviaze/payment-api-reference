@@ -1,0 +1,11 @@
+{
+  "apis": 27,
+  "field_definitions": 973,
+  "schema_blocks": 94,
+  "error_definitions": 2248,
+  "error_occurrences": 2248,
+  "response_matrices": 50,
+  "matrix_rows": 483,
+  "categories": 56,
+  "flow_cases": 56
+}

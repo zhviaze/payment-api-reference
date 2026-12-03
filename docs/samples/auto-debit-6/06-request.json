@@ -1,0 +1,18 @@
+{
+  "total_purchase_amount": 1,
+  "total_purchase_count": 1,
+  "total_subscription_count": 1,
+  "identification_status": "MAIL",
+  "shop_customer_id": "SAMPLE_SHOP_CUSTOMER_ID",
+  "membership_period": 1,
+  "points": 1,
+  "terminal_id": "SAMPLE_TERMINAL_ID",
+  "first_paid_date": 1,
+  "last_purchase_amount": 1,
+  "last_purchase_date": "20261201",
+  "last3months_purchase_amount": 1,
+  "last3months_purchase_count": 1,
+  "past_merchandise_category": "SAMPLE_PAST_MERCHANDISE_CATEGORY",
+  "past_brand_name": "SAMPLE_PAST_BRAND_NAME",
+  "past_payment_method": "SAMPLE_PAST_PAYMENT_METHOD"
+}

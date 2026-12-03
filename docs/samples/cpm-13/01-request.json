@@ -1,0 +1,15 @@
+{
+  "machant_id": "SAMPLE_MERCHANT",
+  "mch_transaction_id": "SAMPLE-PAY-0001",
+  "device_info": "192.0.2.10",
+  "body": "サンプル商品",
+  "total_fee": 1000,
+  "receipt_no": "SAMPLE_RECEIPT_NO",
+  "unique_distinction_id": "00000000-0000-4000-8000-000000000001",
+  "goods_tag": "SAMPLE_GOODS_TAG",
+  "auth_code": "SAMPLE_AUTH_CODE",
+  "cash_register_no": "SAMPLE_CASH_REGISTER_NO",
+  "nonce_str": "sampleNonce000000000000000000001",
+  "sign_type": "HMAC-SHA256",
+  "sign": "0000000000000000000000000000000000000000000000000000000000000000"
+}

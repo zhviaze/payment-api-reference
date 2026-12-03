@@ -1,0 +1,14 @@
+{
+  "mch_code": "SAMPLE_MERCHANT",
+  "mch_transaction_id": "SAMPLE-PAY-0001",
+  "total_fee": 1000,
+  "return_url": "https://merchant.example/return",
+  "detail": "{}",
+  "address_info": "{}",
+  "buyer_info": "{}",
+  "member_info": "{}",
+  "seller_info": "{}",
+  "nonce_str": "sampleNonce000000000000000000001",
+  "sign_type": "HMAC-SHA256",
+  "sign": "0000000000000000000000000000000000000000000000000000000000000000"
+}

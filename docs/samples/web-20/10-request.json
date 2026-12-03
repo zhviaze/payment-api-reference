@@ -1,0 +1,18 @@
+{
+  "buyer_id": "SAMPLE_BUYER_ID",
+  "first_name": "サンプル",
+  "last_name": "利用者",
+  "first_name_kana": "サンプル",
+  "last_name_kana": "リヨウシャ",
+  "company_name": "SAMPLE_COMPANY_NAME",
+  "department": "SAMPLE_DEPARTMENT",
+  "postal_code": "0000000",
+  "address1": "サンプル町1-1",
+  "address2": "サンプルビル",
+  "gender": "MALE",
+  "birthday": "20000101",
+  "email": "sample@example.com",
+  "tel_no": "00000000000",
+  "country": "JP",
+  "create_date": "2026-12-01 10:00:00"
+}

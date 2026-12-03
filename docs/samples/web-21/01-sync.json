@@ -1,0 +1,17 @@
+{
+  "return_code": "SUCCESS",
+  "return_msg": "OK",
+  "result_code": "SUCCESS",
+  "err_code": "SAMPLE_ERR_CODE",
+  "err_code_des": "SAMPLE_ERR_CODE_DES",
+  "nonce_str": "sampleNonce000000000000000000001",
+  "sign": "0000000000000000000000000000000000000000000000000000000000000000",
+  "mch_transaction_id": "SAMPLE-PAY-0001",
+  "total_fee": 1000,
+  "fee_type": "JPY",
+  "isc_transaction_id": "SAMPLE-ISC-PAY-0001",
+  "wx_transaction_id": "SAMPLE-REMOTE-PAY-0001",
+  "sub_pay_type": "SAMPLE_SUB_PAY_T",
+  "trade_state": "SUCCESS",
+  "transaction_info": "SAMPLE_ENCRYPTED_VALUE"
+}

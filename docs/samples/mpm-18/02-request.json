@@ -1,0 +1,7 @@
+{
+  "goods_id": "SAMPLE-GOODS-001",
+  "wxpay_goods_id": "SAMPLE_WXPAY_GOODS_ID",
+  "goods_name": "サンプル商品",
+  "quantity": 1,
+  "price": 1000
+}

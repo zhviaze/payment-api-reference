@@ -1,0 +1,8 @@
+{
+  "machant_id": "SAMPLE_MERCHANT",
+  "fee_type": "JPY",
+  "rate_date": "20261204",
+  "nonce_str": "sampleNonce000000000000000000001",
+  "sign_type": "HMAC-SHA256",
+  "sign": "00000000000000000000000000000000"
+}

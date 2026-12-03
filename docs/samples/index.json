@@ -1,0 +1,807 @@
+[
+  {
+    "file": "samples/cpm-13/01-request.json",
+    "section": "リクエスト",
+    "schema": "",
+    "direction": "request",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/cpm-13/02-response.json",
+    "section": "レスポンス",
+    "schema": "",
+    "direction": "response",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/cpm-13/business-failure.json",
+    "section": "業務失敗の応答例",
+    "schema": "",
+    "direction": "failure",
+    "label": "架空の失敗例"
+  },
+  {
+    "file": "samples/cpm-14/01-request.json",
+    "section": "リクエスト",
+    "schema": "",
+    "direction": "request",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/cpm-14/02-response.json",
+    "section": "レスポンス",
+    "schema": "",
+    "direction": "response",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/cpm-14/03-response.json",
+    "section": "レスポンス",
+    "schema": "transaction_info",
+    "direction": "response",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/cpm-14/business-failure.json",
+    "section": "業務失敗の応答例",
+    "schema": "",
+    "direction": "failure",
+    "label": "架空の失敗例"
+  },
+  {
+    "file": "samples/cpm-15/01-request.json",
+    "section": "リクエスト",
+    "schema": "",
+    "direction": "request",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/cpm-15/02-response.json",
+    "section": "レスポンス",
+    "schema": "",
+    "direction": "response",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/cpm-15/business-failure.json",
+    "section": "業務失敗の応答例",
+    "schema": "",
+    "direction": "failure",
+    "label": "架空の失敗例"
+  },
+  {
+    "file": "samples/cpm-16/01-request.json",
+    "section": "リクエスト",
+    "schema": "",
+    "direction": "request",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/cpm-16/02-response.json",
+    "section": "レスポンス",
+    "schema": "",
+    "direction": "response",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/cpm-16/business-failure.json",
+    "section": "業務失敗の応答例",
+    "schema": "",
+    "direction": "failure",
+    "label": "架空の失敗例"
+  },
+  {
+    "file": "samples/cpm-17/01-request.json",
+    "section": "リクエスト",
+    "schema": "",
+    "direction": "request",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/cpm-17/02-response.json",
+    "section": "レスポンス",
+    "schema": "",
+    "direction": "response",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/cpm-17/business-failure.json",
+    "section": "業務失敗の応答例",
+    "schema": "",
+    "direction": "failure",
+    "label": "架空の失敗例"
+  },
+  {
+    "file": "samples/mpm-18/01-request.json",
+    "section": "リクエスト",
+    "schema": "",
+    "direction": "request",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/mpm-18/02-request.json",
+    "section": "リクエスト",
+    "schema": "detail.goods_detail",
+    "direction": "request",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/mpm-18/03-response.json",
+    "section": "レスポンス",
+    "schema": "",
+    "direction": "response",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/mpm-18/business-failure.json",
+    "section": "業務失敗の応答例",
+    "schema": "",
+    "direction": "failure",
+    "label": "架空の失敗例"
+  },
+  {
+    "file": "samples/mpm-19/01-notify.json",
+    "section": "非同期通知レスポンス",
+    "schema": "",
+    "direction": "notify",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/mpm-19/02-ack.json",
+    "section": "加盟店処理後のレスポンス",
+    "schema": "",
+    "direction": "ack",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/web-20/01-header.json",
+    "section": "リクエスト(Header)",
+    "schema": "",
+    "direction": "header",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/web-20/02-request.json",
+    "section": "リクエスト(Body)",
+    "schema": "",
+    "direction": "request",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/web-20/03-request.json",
+    "section": "リクエスト(Body)",
+    "schema": "detail.goods_detail",
+    "direction": "request",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/web-20/04-request.json",
+    "section": "リクエスト(Body)",
+    "schema": "detail.hotel_detail",
+    "direction": "request",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/web-20/05-request.json",
+    "section": "リクエスト(Body)",
+    "schema": "detail.air_detail",
+    "direction": "request",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/web-20/06-request.json",
+    "section": "リクエスト(Body)",
+    "schema": "detail.study_detail",
+    "direction": "request",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/web-20/07-request.json",
+    "section": "リクエスト(Body)",
+    "schema": "detail.other_detail",
+    "direction": "request",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/web-20/08-request.json",
+    "section": "リクエスト(Body)",
+    "schema": "address_info",
+    "direction": "request",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/web-20/09-request.json",
+    "section": "リクエスト(Body)",
+    "schema": "breakdown_info",
+    "direction": "request",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/web-20/10-request.json",
+    "section": "リクエスト(Body)",
+    "schema": "buyer_info",
+    "direction": "request",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/web-20/11-request.json",
+    "section": "リクエスト(Body)",
+    "schema": "member_info",
+    "direction": "request",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/web-20/12-request.json",
+    "section": "リクエスト(Body)",
+    "schema": "seller_info",
+    "direction": "request",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/web-20/13-response.json",
+    "section": "レスポンス(仮オーダーのURL応答のみ)",
+    "schema": "",
+    "direction": "response",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/web-20/business-failure.json",
+    "section": "業務失敗の応答例",
+    "schema": "",
+    "direction": "failure",
+    "label": "架空の失敗例"
+  },
+  {
+    "file": "samples/web-21/01-sync.json",
+    "section": "同期通知レスポンス(WeChat Pay旧仕様以外)",
+    "schema": "",
+    "direction": "sync",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/web-21/02-notify.json",
+    "section": "非同期通知レスポンス",
+    "schema": "",
+    "direction": "notify",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/web-21/03-notify.json",
+    "section": "非同期通知レスポンス",
+    "schema": "transaction_info",
+    "direction": "notify",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/web-21/04-notify.json",
+    "section": "非同期通知レスポンス",
+    "schema": "address",
+    "direction": "notify",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/web-21/05-notify.json",
+    "section": "非同期通知レスポンス",
+    "schema": "buyer",
+    "direction": "notify",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/web-21/06-ack.json",
+    "section": "加盟店処理後のレスポンス",
+    "schema": "",
+    "direction": "ack",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/web-22/01-request.json",
+    "section": "リクエスト",
+    "schema": "",
+    "direction": "request",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/web-22/02-response.json",
+    "section": "レスポンス",
+    "schema": "",
+    "direction": "response",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/web-22/business-failure.json",
+    "section": "業務失敗の応答例",
+    "schema": "",
+    "direction": "failure",
+    "label": "架空の失敗例"
+  },
+  {
+    "file": "samples/web-23/01-request.json",
+    "section": "リクエスト",
+    "schema": "",
+    "direction": "request",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/web-23/02-response.json",
+    "section": "レスポンス",
+    "schema": "",
+    "direction": "response",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/web-23/business-failure.json",
+    "section": "業務失敗の応答例",
+    "schema": "",
+    "direction": "failure",
+    "label": "架空の失敗例"
+  },
+  {
+    "file": "samples/web-24/01-request.json",
+    "section": "リクエスト",
+    "schema": "",
+    "direction": "request",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/web-24/02-request.json",
+    "section": "リクエスト",
+    "schema": "detail.goods_detail",
+    "direction": "request",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/web-24/03-request.json",
+    "section": "リクエスト",
+    "schema": "address_info",
+    "direction": "request",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/web-24/04-request.json",
+    "section": "リクエスト",
+    "schema": "buyer_info",
+    "direction": "request",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/web-24/05-request.json",
+    "section": "リクエスト",
+    "schema": "member_info",
+    "direction": "request",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/web-24/06-request.json",
+    "section": "リクエスト",
+    "schema": "seller_info",
+    "direction": "request",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/web-24/07-response.json",
+    "section": "レスポンス",
+    "schema": "",
+    "direction": "response",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/web-24/business-failure.json",
+    "section": "業務失敗の応答例",
+    "schema": "",
+    "direction": "failure",
+    "label": "架空の失敗例"
+  },
+  {
+    "file": "samples/web-25/01-notify.json",
+    "section": "通知レスポンス",
+    "schema": "",
+    "direction": "notify",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/web-25/02-notify.json",
+    "section": "通知レスポンス",
+    "schema": "transaction_info",
+    "direction": "notify",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/web-25/03-notify.json",
+    "section": "通知レスポンス",
+    "schema": "address",
+    "direction": "notify",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/web-25/04-notify.json",
+    "section": "通知レスポンス",
+    "schema": "buyer",
+    "direction": "notify",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/web-26/01-request.json",
+    "section": "リクエスト",
+    "schema": "",
+    "direction": "request",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/web-26/02-response.json",
+    "section": "レスポンス",
+    "schema": "",
+    "direction": "response",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/web-26/business-failure.json",
+    "section": "業務失敗の応答例",
+    "schema": "",
+    "direction": "failure",
+    "label": "架空の失敗例"
+  },
+  {
+    "file": "samples/web-27/01-request.json",
+    "section": "リクエスト",
+    "schema": "",
+    "direction": "request",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/web-27/02-response.json",
+    "section": "レスポンス",
+    "schema": "",
+    "direction": "response",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/web-27/business-failure.json",
+    "section": "業務失敗の応答例",
+    "schema": "",
+    "direction": "failure",
+    "label": "架空の失敗例"
+  },
+  {
+    "file": "samples/auto-debit-1/01-header.json",
+    "section": "リクエスト(Header)",
+    "schema": "",
+    "direction": "header",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/auto-debit-1/02-request.json",
+    "section": "リクエスト(Body)",
+    "schema": "",
+    "direction": "request",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/auto-debit-1/03-request.json",
+    "section": "リクエスト(Body)",
+    "schema": "detail.goods_detail",
+    "direction": "request",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/auto-debit-1/04-request.json",
+    "section": "リクエスト(Body)",
+    "schema": "buyer_info",
+    "direction": "request",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/auto-debit-1/05-response.json",
+    "section": "レスポンス",
+    "schema": "",
+    "direction": "response",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/auto-debit-1/business-failure.json",
+    "section": "業務失敗の応答例",
+    "schema": "",
+    "direction": "failure",
+    "label": "架空の失敗例"
+  },
+  {
+    "file": "samples/auto-debit-2/01-request.json",
+    "section": "リクエスト",
+    "schema": "",
+    "direction": "request",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/auto-debit-2/02-response.json",
+    "section": "レスポンス",
+    "schema": "",
+    "direction": "response",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/auto-debit-3/01-request.json",
+    "section": "リクエスト",
+    "schema": "",
+    "direction": "request",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/auto-debit-3/02-response.json",
+    "section": "レスポンス",
+    "schema": "",
+    "direction": "response",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/auto-debit-3/business-failure.json",
+    "section": "業務失敗の応答例",
+    "schema": "",
+    "direction": "failure",
+    "label": "架空の失敗例"
+  },
+  {
+    "file": "samples/auto-debit-4/01-request.json",
+    "section": "リクエスト",
+    "schema": "",
+    "direction": "request",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/auto-debit-4/02-response.json",
+    "section": "レスポンス",
+    "schema": "",
+    "direction": "response",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/auto-debit-4/business-failure.json",
+    "section": "業務失敗の応答例",
+    "schema": "",
+    "direction": "failure",
+    "label": "架空の失敗例"
+  },
+  {
+    "file": "samples/auto-debit-5/01-sync.json",
+    "section": "同期通知結果(WeChat Payミニアプリ方式、アプリ方式以外)",
+    "schema": "",
+    "direction": "sync",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/auto-debit-5/02-notify.json",
+    "section": "非同期通知結果",
+    "schema": "",
+    "direction": "notify",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/auto-debit-5/03-ack.json",
+    "section": "加盟店側処理後の応答",
+    "schema": "",
+    "direction": "ack",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/auto-debit-6/01-request.json",
+    "section": "リクエスト",
+    "schema": "",
+    "direction": "request",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/auto-debit-6/02-request.json",
+    "section": "リクエスト",
+    "schema": "detail.goods_detail",
+    "direction": "request",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/auto-debit-6/03-request.json",
+    "section": "リクエスト",
+    "schema": "address_info",
+    "direction": "request",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/auto-debit-6/04-request.json",
+    "section": "リクエスト",
+    "schema": "breakdown_info",
+    "direction": "request",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/auto-debit-6/05-request.json",
+    "section": "リクエスト",
+    "schema": "buyer_info",
+    "direction": "request",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/auto-debit-6/06-request.json",
+    "section": "リクエスト",
+    "schema": "member_info",
+    "direction": "request",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/auto-debit-6/07-request.json",
+    "section": "リクエスト",
+    "schema": "seller_info",
+    "direction": "request",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/auto-debit-6/08-response.json",
+    "section": "レスポンス",
+    "schema": "",
+    "direction": "response",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/auto-debit-6/business-failure.json",
+    "section": "業務失敗の応答例",
+    "schema": "",
+    "direction": "failure",
+    "label": "架空の失敗例"
+  },
+  {
+    "file": "samples/auto-debit-7/01-notify.json",
+    "section": "非同期通知結果",
+    "schema": "",
+    "direction": "notify",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/auto-debit-7/02-ack.json",
+    "section": "加盟店側処理後の応答",
+    "schema": "",
+    "direction": "ack",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/auto-debit-8/01-request.json",
+    "section": "リクエスト",
+    "schema": "",
+    "direction": "request",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/auto-debit-8/02-response.json",
+    "section": "レスポンス",
+    "schema": "",
+    "direction": "response",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/auto-debit-8/business-failure.json",
+    "section": "業務失敗の応答例",
+    "schema": "",
+    "direction": "failure",
+    "label": "架空の失敗例"
+  },
+  {
+    "file": "samples/auto-debit-9/01-request.json",
+    "section": "リクエスト",
+    "schema": "",
+    "direction": "request",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/auto-debit-9/02-response.json",
+    "section": "レスポンス",
+    "schema": "",
+    "direction": "response",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/auto-debit-9/business-failure.json",
+    "section": "業務失敗の応答例",
+    "schema": "",
+    "direction": "failure",
+    "label": "架空の失敗例"
+  },
+  {
+    "file": "samples/auto-debit-10/01-request.json",
+    "section": "リクエスト",
+    "schema": "",
+    "direction": "request",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/auto-debit-10/02-request.json",
+    "section": "リクエスト",
+    "schema": "detail.goods_detail",
+    "direction": "request",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/auto-debit-10/03-request.json",
+    "section": "リクエスト",
+    "schema": "address_info",
+    "direction": "request",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/auto-debit-10/04-request.json",
+    "section": "リクエスト",
+    "schema": "buyer_info",
+    "direction": "request",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/auto-debit-10/05-request.json",
+    "section": "リクエスト",
+    "schema": "member_info",
+    "direction": "request",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/auto-debit-10/06-request.json",
+    "section": "リクエスト",
+    "schema": "seller_info",
+    "direction": "request",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/auto-debit-10/07-response.json",
+    "section": "レスポンス",
+    "schema": "",
+    "direction": "response",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/auto-debit-10/business-failure.json",
+    "section": "業務失敗の応答例",
+    "schema": "",
+    "direction": "failure",
+    "label": "架空の失敗例"
+  },
+  {
+    "file": "samples/auto-debit-11/01-request.json",
+    "section": "リクエスト",
+    "schema": "",
+    "direction": "request",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/auto-debit-11/02-response.json",
+    "section": "レスポンス",
+    "schema": "",
+    "direction": "response",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/auto-debit-11/business-failure.json",
+    "section": "業務失敗の応答例",
+    "schema": "",
+    "direction": "failure",
+    "label": "架空の失敗例"
+  },
+  {
+    "file": "samples/auto-debit-12/01-request.json",
+    "section": "リクエスト",
+    "schema": "",
+    "direction": "request",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/auto-debit-12/02-response.json",
+    "section": "レスポンス",
+    "schema": "",
+    "direction": "response",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/auto-debit-12/03-response.json",
+    "section": "レスポンス",
+    "schema": "balance_details",
+    "direction": "response",
+    "label": "構造確認用・条件混在"
+  },
+  {
+    "file": "samples/auto-debit-12/business-failure.json",
+    "section": "業務失敗の応答例",
+    "schema": "",
+    "direction": "failure",
+    "label": "架空の失敗例"
+  }
+]

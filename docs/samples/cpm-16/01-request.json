@@ -1,0 +1,8 @@
+{
+  "machant_id": "SAMPLE_MERCHANT",
+  "isc_refund_id": "SAMPLE-ISC-REFUND-0001",
+  "mch_refund_id": "SAMPLE-REFUND-0001",
+  "nonce_str": "sampleNonce000000000000000000001",
+  "sign_type": "HMAC-SHA256",
+  "sign": "0000000000000000000000000000000000000000000000000000000000000000"
+}

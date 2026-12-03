@@ -1,0 +1,13 @@
+{
+  "return_code": "SUCCESS",
+  "return_msg": "OK",
+  "result_code": "SUCCESS",
+  "err_code": "SAMPLE_ERR_CODE",
+  "err_code_des": "SAMPLE_ERR_CODE_DES",
+  "nonce_str": "sampleNonce000000000000000000001",
+  "sign_type": "HMAC-SHA256",
+  "sign": "00000000000000000000000000000000",
+  "fee_type": "JPY",
+  "rate_date": "20261204",
+  "rate": "6500000"
+}

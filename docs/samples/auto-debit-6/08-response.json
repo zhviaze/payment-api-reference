@@ -1,0 +1,19 @@
+{
+  "return_code": "SUCCESS",
+  "return_msg": "OK",
+  "result_code": "SUCCESS",
+  "err_code": "SAMPLE_ERR_CODE",
+  "err_code_des": "SAMPLE_ERR_CODE_DES",
+  "nonce_str": "sampleNonce000000000000000000001",
+  "sign_type": "HMAC-SHA256",
+  "sign": "0000000000000000000000000000000000000000000000000000000000000000",
+  "isc_transaction_id": "SAMPLE-ISC-PAY-0001",
+  "mch_transaction_id": "SAMPLE-PAY-0001",
+  "remote_transaction_id": "SAMPLE-REMOTE-PAY-0001",
+  "total_fee": 1000,
+  "sub_pay_type": "SAMPLE_SUB_PAY_TYPE",
+  "time_end": "20261204100500",
+  "trade_state": "SUCCESS",
+  "trade_state_desc": "SAMPLE_TRADE_STATE_DESC",
+  "device_id": "192.0.2.10"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "サンプル利用者",
+  "name_kana": "サンプルリヨウシャ",
+  "company_name": "SAMPLE_COMPANY_NAME",
+  "department": "SAMPLE_DEPARTMENT",
+  "tel_no": "00000000000",
+  "address1": "サンプル町1-1",
+  "address2": "サンプルビル",
+  "city": "サンプル市",
+  "province": "東京都",
+  "postal_code": "0000000"
+}
