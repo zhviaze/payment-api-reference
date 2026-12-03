@@ -1,0 +1,10 @@
+{
+  "return_code": "SUCCESS",
+  "result_code": "SUCCESS",
+  "nonce_str": "sampleNonce000000000000000000001",
+  "sign_type": "HMAC-SHA256",
+  "sign": "0000000000000000000000000000000000000000000000000000000000000000",
+  "mch_contract_id": "SAMPLE-CONTRACT-0001",
+  "contract_id": "SAMPLE-CONTRACT-0001",
+  "state": "SAMPLE_STATE"
+}

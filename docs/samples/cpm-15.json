@@ -1,0 +1,9 @@
+{
+  "machant_id": "SAMPLE_MERCHANT",
+  "mch_refund_id": "SAMPLE-REFUND-0001",
+  "refund_fee": 1000,
+  "unique_distinction_id": "00000000-0000-4000-8000-000000000001",
+  "nonce_str": "sampleNonce000000000000000000001",
+  "sign_type": "HMAC-SHA256",
+  "sign": "0000000000000000000000000000000000000000000000000000000000000000"
+}

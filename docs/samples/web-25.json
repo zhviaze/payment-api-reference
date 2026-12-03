@@ -1,0 +1,10 @@
+{
+  "return_code": "SUCCESS",
+  "result_code": "SUCCESS",
+  "nonce_str": "sampleNonce000000000000000000001",
+  "sign_type": "HMAC-SHA256",
+  "sign": "0000000000000000000000000000000000000000000000000000000000000000",
+  "mch_transaction_id": "SAMPLE-PAY-0001",
+  "wx_order_id": "SAMPLE_WX_ORDER_ID",
+  "transaction_info": "SAMPLE_TRANSACTION_INFO"
+}

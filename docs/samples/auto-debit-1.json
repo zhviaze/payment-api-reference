@@ -1,0 +1,12 @@
+{
+  "mch_code": "SAMPLE_MERCHANT",
+  "pay_type": "0",
+  "mch_contract_id": "SAMPLE-CONTRACT-0001",
+  "notify_url": "https://merchant.example/contracts/notify",
+  "nonce_str": "sampleNonce000000000000000000001",
+  "sign_type": "HMAC-SHA256",
+  "sign": "0000000000000000000000000000000000000000000000000000000000000000",
+  "scene": "QR_SCAN",
+  "user_display_name": "サンプル会員",
+  "return_url": "https://merchant.example/contracts/return"
+}

@@ -1,0 +1,8 @@
+{
+  "appId": "SAMPLE_APPID",
+  "extraData": "SAMPLE_EXTRADATA",
+  "path": "SAMPLE_PATH",
+  "success": "SAMPLE_SUCCESS",
+  "fail": "SAMPLE_FAIL",
+  "complete": "SAMPLE_COMPLETE"
+}

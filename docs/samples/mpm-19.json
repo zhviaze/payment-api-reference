@@ -1,0 +1,12 @@
+{
+  "return_code": "SUCCESS",
+  "result_code": "SUCCESS",
+  "nonce_str": "sampleNonce000000000000000000001",
+  "sign": "0000000000000000000000000000000000000000000000000000000000000000",
+  "device_id": "192.0.2.10",
+  "total_fee": 1000,
+  "isc_transaction_id": "SAMPLE-ISC-PAY-0001",
+  "mch_transaction_id": "SAMPLE-PAY-0001",
+  "wx_transaction_id": "SAMPLE_WX_TRANSACTION_ID",
+  "time_end": "20261203120000"
+}

@@ -1,0 +1,10 @@
+{
+  "machant_id": "SAMPLE_MERCHANT",
+  "mch_transaction_id": "SAMPLE-PAY-0001",
+  "device_id": "192.0.2.10",
+  "total_fee": 1000,
+  "notify_url": "https://merchant.example/notify",
+  "nonce_str": "sampleNonce000000000000000000001",
+  "sign_type": "HMAC-SHA256",
+  "sign": "0000000000000000000000000000000000000000000000000000000000000000"
+}
